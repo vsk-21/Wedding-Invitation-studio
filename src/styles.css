@@ -97,3 +97,36 @@ textarea { resize: vertical; min-height: 70px; }
     print-color-adjust: exact;
   }
 }
+
+/* Additional border styles */
+.card .frame-dotted { border-style: dotted; border-width: 2px; opacity: 0.55; }
+.card .frame-thick { border-width: 3px; opacity: 0.55; }
+.card .frame-thin { inset: 22px; opacity: 0.4; }
+.card .frame-arch { border-radius: 50% 50% 4px 4px / 22% 22% 4px 4px; }
+.card .frame-arch.inner { inset: 21px; border-radius: 50% 50% 2px 2px / 21% 21% 2px 2px; opacity: 0.25; }
+.card .frame-art { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+.card .frame-art .frame, .card .frame-art .frame2 { z-index: auto; }
+.card .corner-art { position: absolute; width: clamp(42px, 15%, 70px); height: auto; aspect-ratio: 1; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.card .corner-art .fill { fill: currentColor; stroke: none; }
+.card .corner-art.tl { top: 8px; left: 8px; }
+.card .corner-art.tr { top: 8px; right: 8px; transform: scaleX(-1); }
+.card .corner-art.bl { bottom: 8px; left: 8px; transform: scaleY(-1); }
+.card .corner-art.br { bottom: 8px; right: 8px; transform: scale(-1, -1); }
+.card .frame-deco { opacity: 0.6; }
+.card .frame-deco .frame { inset: 24px; opacity: 0.5; }
+.card .frame-deco .frame2 { inset: 29px; opacity: 0.3; }
+.card .deco-diamond { position: absolute; left: 50%; width: 9px; height: 9px; background: currentColor; transform: translate(-50%, -50%) rotate(45deg); }
+.card .deco-diamond.top { top: 24px; }
+.card .deco-diamond.bottom { top: calc(100% - 24px); }
+.card .frame-scallop { inset: 12px; opacity: 0.5; }
+.card .scallop { position: absolute; --ring: radial-gradient(circle, transparent 5px, currentColor 5.2px, currentColor 6.4px, transparent 6.6px); }
+.card .scallop.top, .card .scallop.bottom { left: 6px; right: 6px; height: 7px; background-repeat: repeat-x; background-size: 12px 14px; }
+.card .scallop.left, .card .scallop.right { top: 6px; bottom: 6px; width: 7px; background-repeat: repeat-y; background-size: 14px 12px; }
+.card .scallop.top { top: 0; background-image: var(--ring); background-position: center top 0; }
+.card .scallop.bottom { bottom: 0; background-image: var(--ring); background-position: center bottom 0; }
+.card .scallop.left { left: 0; background-image: var(--ring); background-position: left 0 center; }
+.card .scallop.right { right: 0; background-image: var(--ring); background-position: right 0 center; }
+.card .scallop-line { position: absolute; inset: 12px; border: 1px solid currentColor; opacity: 0.6; }
+.card .frame-flourish { opacity: 0.65; }
+.card .frame-botanical { opacity: 0.6; }
+.card .frame-botanical .frame { inset: 18px; opacity: 0.45; }
