@@ -16,6 +16,13 @@ export const BORDERS = {
   dashed: { name: "Dashed" },
   ornate: { name: "Ornate" },
   floral: { name: "Floral" },
+  dotted: { name: "Dotted" },
+  classic: { name: "Thick & Thin" },
+  deco: { name: "Art Deco" },
+  scalloped: { name: "Scalloped" },
+  arch: { name: "Arch" },
+  flourish: { name: "Flourish" },
+  botanical: { name: "Botanical" },
   none: { name: "None" },
 };
 
