@@ -18,9 +18,9 @@ export default function App() {
 
   return (
     <div id="top">
-      <aside className="ad-banner" aria-label="Advertisement">
+      {/* <aside className="ad-banner" aria-label="Advertisement">
         <span>Advertisement</span>
-      </aside>
+      </aside> */}
       <header className="site-header">
         <nav className="navbar" aria-label="Main navigation">
           {/* <a className="brand" href="#top" aria-label="Wedding Invitation Maker home">
