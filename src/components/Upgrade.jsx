@@ -12,7 +12,7 @@ export default function Upgrade(){
       <div className="pricing-grid">
         <article className="pricing-card">
           <h2>Free</h2>
-          <p className="plan-price">$0 <span>forever</span></p>
+          <p className="plan-price">₹0 <span>forever</span></p>
           <p className="plan-description">Everything you need to create an invitation.</p>
           <ul>
             <li>Invitation editor</li>
@@ -28,7 +28,7 @@ export default function Upgrade(){
         <article className="pricing-card featured">
           <span className="popular-label">MOST POPULAR</span>
           <h2>Pro</h2>
-          <p className="plan-price">$9 <span>per invitation</span></p>
+          <p className="plan-price">₹100 <span>per invitation</span></p>
           <p className="plan-description">More ways to make your invitation your own.</p>
           <ul>
             <li>Everything in Free</li>
